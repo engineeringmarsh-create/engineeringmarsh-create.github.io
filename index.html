@@ -1662,7 +1662,7 @@ img{max-width:100%}
 /* COURSE SWITCH. Classes: 1 basic, 2 aero, 3 ftc, 4 adv, 5 hon. To publish one class only, set LOCK to its code (hides the switch, fixes the class).
    basic, aero and adv run from edcss/edjs below (adv also uses the advjs slot). ftc and hon each show the page stored in its cls-CODE script slot near the end of the file; an empty slot shows a 'not built yet' page.
    Only the chosen class is ever built and run: switching classes reloads the page with the new class, so the old one is fully unloaded. */
-(function(){var LOCK='';var ED=LOCK,ls=null;try{ls=window.localStorage}catch(e){}
+(function(){var LOCK='adv';var ED=LOCK,ls=null;try{ls=window.localStorage}catch(e){}
 var q=(location.hash.match(/course-(basic|aero|ftc|adv|hon)/)||location.search.match(/[?&]course=(basic|aero|ftc|adv|hon)/)||[])[1];
 /* opening the file always starts on Basic Engineering; switching classes puts #course-… in the address, so a reload stays in the same class */
 if(!ED)ED=q||'basic';
